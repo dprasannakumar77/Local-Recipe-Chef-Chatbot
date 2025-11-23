@@ -1,0 +1,378 @@
+[
+  {
+    "ingredients": "egg, milk",
+    "recipe": "Milk Egg Omelette\n1. Beat eggs with milk\n2. Add salt & pepper\n3. Fry on tawa\n4. Fold and serve"
+  },
+  {
+    "ingredients": "egg, capsicum",
+    "recipe": "Capsicum Egg Bhurji\n1. Saute capsicum\n2. Add whisked eggs\n3. Add salt, chili\n4. Scramble & serve"
+  },
+  {
+    "ingredients": "egg, bread, onion",
+    "recipe": "Masala Bread Omelette\n1. Beat eggs with onion\n2. Dip bread\n3. Fry both sides\n4. Serve with ketchup"
+  },
+  {
+    "ingredients": "tomato, potato, onion",
+    "recipe": "Mixed Veg Curry\n1. Fry onion\n2. Add tomato + potato\n3. Add spices\n4. Cook till soft"
+  },
+  {
+    "ingredients": "rice, potato",
+    "recipe": "Aloo Rice\n1. Fry boiled potato cubes\n2. Add cooked rice\n3. Add salt & pepper\n4. Mix and serve"
+  },
+  {
+    "ingredients": "rice, curd",
+    "recipe": "Curd Rice\n1. Mix rice + curd\n2. Add salt\n3. Temper mustard + curry leaves\n4. Serve chilled"
+  },
+  {
+    "ingredients": "rice, lemon",
+    "recipe": "Lemon Rice\n1. Temper mustard & peanuts\n2. Add turmeric + lemon\n3. Add rice\n4. Mix and serve"
+  },
+  {
+    "ingredients": "potato, capsicum",
+    "recipe": "Aloo Capsicum Fry\n1. Fry potato\n2. Add capsicum\n3. Add chili, salt\n4. Cook till soft"
+  },
+  {
+    "ingredients": "tomato, egg",
+    "recipe": "Egg Tomato Bhurji\n1. Fry tomato\n2. Pour whisked eggs\n3. Add spices\n4. Scramble and serve"
+  },
+  {
+    "ingredients": "bread, tomato",
+    "recipe": "Tomato Bread Upma\n1. Fry tomato + onion\n2. Add torn bread\n3. Add salt, chili\n4. Mix well"
+  },
+  {
+    "ingredients": "paneer, onion",
+    "recipe": "Simple Paneer Masala\n1. Fry onion paste\n2. Add turmeric, chili\n3. Add paneer\n4. Cook 5 mins"
+  },
+  {
+    "ingredients": "paneer, capsicum, onion",
+    "recipe": "Paneer Jalfrezi\n1. Saute onion + capsicum\n2. Add paneer strips\n3. Add chili sauce\n4. Toss & serve"
+  },
+  {
+    "ingredients": "paneer, peas",
+    "recipe": "Matar Paneer Quick\n1. Fry onion + tomato\n2. Add peas + paneer\n3. Add masala\n4. Cook 10 mins"
+  },
+  {
+    "ingredients": "rice, ghee",
+    "recipe": "Ghee Rice\n1. Melt ghee\n2. Add cooked rice\n3. Add salt\n4. Mix gently"
+  },
+  {
+    "ingredients": "banana, honey",
+    "recipe": "Honey Banana Bowl\n1. Slice banana\n2. Add honey\n3. Add nuts\n4. Serve"
+  },
+  {
+    "ingredients": "apple, milk",
+    "recipe": "Apple Milkshake\n1. Blend apple + milk\n2. Add sugar\n3. Chill & serve"
+  },
+  {
+    "ingredients": "banana, oats",
+    "recipe": "Banana Oats Porridge\n1. Cook oats in milk\n2. Add banana slices\n3. Add honey"
+  },
+  {
+    "ingredients": "rice, carrot",
+    "recipe": "Carrot Rice\n1. Grate carrot\n2. Fry lightly\n3. Add rice + salt\n4. Mix well"
+  },
+  {
+    "ingredients": "tomato, capsicum",
+    "recipe": "Tomato Capsicum Sabzi\n1. Saute capsicum\n2. Add tomato\n3. Add salt + chili\n4. Cook till soft"
+  },
+  {
+    "ingredients": "chicken, curd",
+    "recipe": "Curd Chicken Fry\n1. Marinate chicken in curd + spices\n2. Fry till cooked\n3. Serve hot"
+  },
+  {
+    "ingredients": "chicken, tomato, capsicum",
+    "recipe": "Chicken Masala Fry\n1. Fry onion + tomato\n2. Add chicken\n3. Add capsicum\n4. Cook 20 mins"
+  },
+  {
+    "ingredients": "paneer, butter",
+    "recipe": "Butter Paneer Fry\n1. Heat butter\n2. Add paneer cubes\n3. Add pepper & salt\n4. Toss"
+  },
+  {
+    "ingredients": "egg, cheese",
+    "recipe": "Cheese Omelette\n1. Beat eggs\n2. Add cheese\n3. Fry\n4. Fold & serve"
+  },
+  {
+    "ingredients": "milk, coffee",
+    "recipe": "Cold Coffee\n1. Blend milk + coffee + sugar\n2. Add ice\n3. Serve"
+  },
+  {
+    "ingredients": "bread, butter",
+    "recipe": "Butter Toast\n1. Apply butter\n2. Toast\n3. Serve hot"
+  },
+  {
+    "ingredients": "rice, coconut",
+    "recipe": "Coconut Rice\n1. Fry coconut\n2. Add rice\n3. Add salt\n4. Mix"
+  },
+  {
+    "ingredients": "potato, peas",
+    "recipe": "Aloo Matar Sabzi\n1. Fry onion\n2. Add peas + potato\n3. Add spices\n4. Cook 10 mins"
+  },
+  {
+    "ingredients": "potato, curd",
+    "recipe": "Dahi Aloo\n1. Fry potato\n2. Add curd + spices\n3. Stir gently"
+  },
+  {
+    "ingredients": "rice, egg, capsicum",
+    "recipe": "Capsicum Egg Rice\n1. Scramble eggs\n2. Saute capsicum\n3. Add rice\n4. Mix"
+  },
+  {
+    "ingredients": "chicken, onion, curd",
+    "recipe": "Dahi Chicken Curry\n1. Fry onion\n2. Add curd + spices\n3. Add chicken\n4. Cook"
+  },
+  {
+    "ingredients": "paneer, onion, capsicum",
+    "recipe": "Paneer Tawa Masala\n1. Saute onion + capsicum\n2. Add paneer\n3. Add masala"
+  },
+  {
+    "ingredients": "tomato, curd",
+    "recipe": "Tomato Raita\n1. Chop tomato\n2. Mix with curd\n3. Add salt + pepper"
+  },
+  {
+    "ingredients": "onion, curd",
+    "recipe": "Onion Raita\n1. Chop onion\n2. Mix with curd\n3. Add jeera powder"
+  },
+  {
+    "ingredients": "potato, bread",
+    "recipe": "Bread Aloo Fry\n1. Fry potato cubes\n2. Add torn bread\n3. Add chili & salt"
+  },
+  {
+    "ingredients": "egg, rice, tomato",
+    "recipe": "Tomato Egg Rice\n1. Make egg bhurji\n2. Add cooked rice\n3. Add tomato + salt\n4. Mix"
+  },
+  {
+    "ingredients": "milk, banana, oats",
+    "recipe": "Oats Banana Shake\n1. Blend banana + oats + milk\n2. Add honey"
+  },
+  {
+    "ingredients": "onion, carrot",
+    "recipe": "Onion Carrot Fry\n1. Fry onion\n2. Add carrot\n3. Add salt + pepper"
+  },
+  {
+    "ingredients": "paneer, tomato",
+    "recipe": "Paneer Tamatar Sabzi\n1. Cook tomato puree\n2. Add paneer\n3. Add spices"
+  },
+  {
+    "ingredients": "cabbage, carrot",
+    "recipe": "Cabbage Carrot Fry\n1. Saute veggies\n2. Add salt + chili\n3. Cook 5 mins"
+  },
+  {
+    "ingredients": "carrot, curd",
+    "recipe": "Carrot Raita\n1. Grate carrot\n2. Mix with curd + salt"
+  },
+  {
+    "ingredients": "boiled egg, masala",
+    "recipe": "Masala Boiled Eggs\n1. Halve eggs\n2. Sprinkle pepper + chili\n3. Serve"
+  },
+  {
+    "ingredients": "potato, egg",
+    "recipe": "Aloo Egg Fry\n1. Fry potato\n2. Add boiled egg pieces\n3. Add masala"
+  },
+  {
+    "ingredients": "potato, rice, curd",
+    "recipe": "Aloo Curd Rice\n1. Fry potato\n2. Add rice + curd\n3. Mix"
+  },
+  {
+    "ingredients": "carrot, egg",
+    "recipe": "Carrot Egg Bhurji\n1. Grate carrot\n2. Add eggs\n3. Scramble with spices"
+  },
+  {
+    "ingredients": "tomato, chili",
+    "recipe": "Spicy Tomato Fry\n1. Fry tomatoes\n2. Add chili + salt"
+  },
+  {
+    "ingredients": "milk, sugar, cardamom",
+    "recipe": "Masala Milk\n1. Boil milk\n2. Add sugar + cardamom"
+  },
+  {
+    "ingredients": "rice, onion, curd",
+    "recipe": "Onion Curd Rice\n1. Mix rice + curd\n2. Add chopped onion"
+  },
+  {
+    "ingredients": "capsicum, tomato",
+    "recipe": "Capsicum Tomato Masala\n1. Saute capsicum\n2. Add tomato\n3. Cook with spices"
+  },
+  {
+    "ingredients": "chicken, green chili",
+    "recipe": "Green Chili Chicken\n1. Fry chicken\n2. Add green chilies\n3. Cook 15 mins"
+  },
+  {
+    "ingredients": "paneer, tomato, peas",
+    "recipe": "Paneer Matar Masala\n1. Fry peas\n2. Add tomato gravy\n3. Add paneer"
+  },
+  {
+    "ingredients": "bread, butter, sugar",
+    "recipe": "Sweet Butter Toast\n1. Spread butter\n2. Sprinkle sugar\n3. Toast lightly"
+  },
+  {
+    "ingredients": "egg, rice flour",
+    "recipe": "Crispy Egg Fry\n1. Coat egg pieces in rice flour\n2. Fry till crisp"
+  },
+  {
+    "ingredients": "potato, bread crumbs",
+    "recipe": "Potato Cutlet\n1. Mash potato\n2. Add spices\n3. Coat with crumbs\n4. Shallow fry"
+  },
+  {
+    "ingredients": "banana, milk powder",
+    "recipe": "Banana Smoothie\n1. Blend banana + milk + milk powder\n2. Serve chilled"
+  },
+  {
+    "ingredients": "tomato, rice flour",
+    "recipe": "Tomato Chilla\n1. Make batter with tomato puree\n2. Pour on tawa\n3. Cook both sides"
+  },
+  {
+    "ingredients": "onion, flour",
+    "recipe": "Onion Pakoda\n1. Mix onion + besan\n2. Add chili\n3. Fry"
+  },
+  {
+    "ingredients": "potato, besan",
+    "recipe": "Aloo Pakoda\n1. Slice potatoes\n2. Dip in besan\n3. Fry"
+  },
+  {
+    "ingredients": "egg, onion, bread",
+    "recipe": "Egg Sandwich\n1. Make egg bhurji\n2. Fill between bread\n3. Toast"
+  },
+  {
+    "ingredients": "paneer, curd",
+    "recipe": "Paneer Dahi Gravy\n1. Add curd to gravy\n2. Add paneer\n3. Cook gently"
+  },
+  {
+    "ingredients": "milk, cocoa",
+    "recipe": "Hot Chocolate\n1. Mix cocoa + milk\n2. Add sugar\n3. Boil"
+  },
+  {
+    "ingredients": "carrot, peas",
+    "recipe": "Carrot Peas Sabzi\n1. Fry peas\n2. Add carrot\n3. Cook"
+  },
+  {
+    "ingredients": "rice, tomato sauce",
+    "recipe": "Tomato Sauce Rice\n1. Add sauce to rice\n2. Add pepper\n3. Mix"
+  },
+  {
+    "ingredients": "bread, curd",
+    "recipe": "Bread Raita\n1. Tear bread\n2. Mix with curd\n3. Add spices"
+  },
+  {
+    "ingredients": "onion, egg, pepper",
+    "recipe": "Pepper Egg Fry\n1. Fry onion\n2. Add eggs\n3. Add pepper"
+  },
+  {
+    "ingredients": "rice, butter",
+    "recipe": "Butter Rice\n1. Melt butter\n2. Add rice\n3. Mix"
+  },
+  {
+    "ingredients": "boiled egg, tomato",
+    "recipe": "Tomato Egg Curry\n1. Make tomato gravy\n2. Add boiled eggs\n3. Cook 5 mins"
+  },
+  {
+    "ingredients": "tomato, onion, curd",
+    "recipe": "Tomato Onion Raita\n1. Mix chopped tomato + onion + curd\n2. Add salt"
+  },
+  {
+    "ingredients": "potato, tomato, peas",
+    "recipe": "Veg Mix Curry\n1. Fry tomato\n2. Add peas + potato\n3. Add masala"
+  },
+  {
+    "ingredients": "banana, peanut butter",
+    "recipe": "Banana PB Toast\n1. Spread peanut butter\n2. Add banana slices"
+  },
+  {
+    "ingredients": "rice, garlic",
+    "recipe": "Garlic Rice\n1. Fry garlic\n2. Add rice\n3. Add salt"
+  },
+  {
+    "ingredients": "egg, garlic",
+    "recipe": "Garlic Egg Fry\n1. Fry garlic\n2. Add eggs\n3. Scramble"
+  },
+  {
+    "ingredients": "apple, oats",
+    "recipe": "Apple Oatmeal\n1. Cook oats\n2. Add apple\n3. Serve"
+  },
+  {
+    "ingredients": "rice, chili",
+    "recipe": "Spicy Rice\n1. Fry chili\n2. Add rice\n3. Mix"
+  },
+  {
+    "ingredients": "chicken, pepper",
+    "recipe": "Pepper Chicken Fry\n1. Fry chicken\n2. Add pepper + salt"
+  },
+  {
+    "ingredients": "paneer, garlic",
+    "recipe": "Garlic Paneer Fry\n1. Fry garlic\n2. Add paneer\n3. Stir fry"
+  },
+  {
+    "ingredients": "tomato, capsicum, peas",
+    "recipe": "Simple Veg Fry\n1. Fry tomato\n2. Add capsicum + peas\n3. Add masala"
+  },
+  {
+    "ingredients": "rice, onion, lemon",
+    "recipe": "Onion Lemon Rice\n1. Fry onion\n2. Add rice\n3. Add lemon juice"
+  },
+  {
+    "ingredients": "banana, jaggery",
+    "recipe": "Banana Jaggery Bowl\n1. Slice banana\n2. Add jaggery syrup"
+  },
+  {
+    "ingredients": "milk, vermicelli",
+    "recipe": "Sweet Sevai\n1. Boil milk\n2. Add sevai\n3. Add sugar"
+  },
+  {
+    "ingredients": "bread, cheese",
+    "recipe": "Cheese Toast\n1. Add cheese on bread\n2. Toast"
+  },
+  {
+    "ingredients": "rice, paneer",
+    "recipe": "Paneer Rice\n1. Fry paneer\n2. Add rice + salt\n3. Mix"
+  },
+  {
+    "ingredients": "potato, garlic",
+    "recipe": "Garlic Aloo Fry\n1. Fry garlic\n2. Add potatoes\n3. Cook"
+  },
+  {
+    "ingredients": "chicken, onion, garlic",
+    "recipe": "Garlic Chicken\n1. Fry garlic + onion\n2. Add chicken\n3. Cook"
+  },
+  {
+    "ingredients": "egg, tomato sauce",
+    "recipe": "Egg in Sauce\n1. Make omelette\n2. Add sauce\n3. Roll & eat"
+  },
+  {
+    "ingredients": "bread, curd, onion",
+    "recipe": "Spicy Bread Raita\n1. Add onion to curd\n2. Add bread cubes\n3. Mix"
+  },
+  {
+    "ingredients": "milk, sugar, oats",
+    "recipe": "Sweet Oats\n1. Cook oats\n2. Add sugar + milk"
+  },
+  {
+    "ingredients": "paneer, chili sauce",
+    "recipe": "Chili Paneer Dry\n1. Fry paneer\n2. Add chili sauce\n3. Toss"
+  },
+  {
+    "ingredients": "rice, egg, tomato, capsicum",
+    "recipe": "Egg Veg Rice\n1. Make bhurji\n2. Add veggies\n3. Add rice"
+  },
+  {
+    "ingredients": "banana, curd",
+    "recipe": "Banana Curd Bowl\n1. Slice banana\n2. Add curd\n3. Add honey"
+  },
+  {
+    "ingredients": "rice, onion, capsicum",
+    "recipe": "Veg Rice\n1. Fry onion + capsicum\n2. Add rice\n3. Mix"
+  },
+  {
+    "ingredients": "onion, garlic",
+    "recipe": "Garlic Onion Fry\n1. Fry garlic + onion\n2. Add pepper"
+  },
+  {
+    "ingredients": "milk, bread",
+    "recipe": "Milk Bread Sweet\n1. Heat milk\n2. Dip bread\n3. Add sugar"
+  },
+  {
+    "ingredients": "paneer, lemon",
+    "recipe": "Lemon Paneer\n1. Fry paneer\n2. Add lemon + pepper"
+  },
+  {
+    "ingredients": "chicken, tomato sauce",
+    "recipe": "Tomato Chicken Fry\n1. Fry chicken\n2. Add sauce\n3. Cook"
+  }
+]
